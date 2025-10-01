@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import HomeScreen from "./components/HomeScreen";
 import PlayerSetup from "./components/PlayerSetup";
 import SectionsScreen from "./components/SectionsScreen";
-import Gameboard from "./components/Gameboard";
+import Gameboard from "./components/Gameboard.tsx";
 import InstructionScreen from "./components/InstructionScreen";
 
 const SHOPIFY_CHECKOUT_URL =
